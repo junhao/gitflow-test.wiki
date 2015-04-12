@@ -17,7 +17,9 @@ $ git hf init
 
 ### 开始一个新功能的开发 (Work on a Feature)
 
-**建立新的分支**   
+**建立新的分支**
+
+   
 ```sh
 $ git hf feature start <your initial>-<feature name>
 ```
@@ -27,7 +29,10 @@ $ git hf feature start <your initial>-<feature name>
 
 **开发功能并测试**   
 
+
 **提交修改**   
+
+
 ```sh
 $ git hg push
 ```
@@ -64,7 +69,7 @@ $ git hg release finish '<version>'
 $ git hf update
 $ git hf hotfix start <version>
 ```
-> 修改代码、修复线上版本
+> 修改代码、修复线上版本   
 ```sh
 $ git hf hotfix finish <version>
 ```
