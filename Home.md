@@ -4,10 +4,10 @@
 
 ### 开始 (Getting Started)
 
-** 安装HubFlow   
+** 安装HubFlow **  
 http://datasift.github.io/gitflow/TheHubFlowTools.html
 
-** 安装gitflow-completion (安装后可用tab键自动补全branch名)   
+** 安装gitflow-completion (安装后可用tab键自动补全branch名) **   
 https://github.com/bobthecow/git-flow-completion
 
 * 到git repository中初始化
