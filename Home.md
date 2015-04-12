@@ -43,7 +43,8 @@ $ git hf update
 $ git rebase -i develop
 $ git push -f
 ```
-> 目标：将所有的commits整理成一个或者几个比较重要的commit，并确保新的代码会出现在develop分支现有代码之后   
+> 目标：将所有的commits整理成一个或者几个比较重要的commit，并确保新的代码会出现在develop分支现有代码之后，以保持提交历史的整洁性   
+>
 > 在这一步可能会出现conflicts, 需要人工解决
 
 **6. 在github上merge pull request**   
