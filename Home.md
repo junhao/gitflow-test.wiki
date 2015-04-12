@@ -17,7 +17,7 @@ $ git hf init
 
 ### 开始一个新功能的开发 (Work on a Feature)
 
-**建立新的分支**
+**1. 建立新的分支**
 
    
 ```sh
@@ -27,7 +27,7 @@ $ git hf feature start <your initial>-<feature name>
 > 如果是bugfix, branch命名中加上bugfix   
 > 例如: jjh-bugfix-some-user-cannot-login
 
-**开发功能并测试**   
+**2. 开发功能并测试**   
 
 
 **提交修改**   
