@@ -86,6 +86,9 @@ $ git hf hotfix finish <version>
 * [Using git-flow to automate your git branching workflow][1]  
 * [Effective pull requests and other good practices for teams using github][2]
 
+### Issues
+* 如何禁止对master和develop分支的forced push
+
 [GitFlow]:http://nvie.com/posts/a-successful-git-branching-model/
 [Hubflow]:http://datasift.github.io/gitflow/index.html
 [1]:http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/
