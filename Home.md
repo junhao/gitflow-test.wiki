@@ -10,7 +10,7 @@ http://datasift.github.io/gitflow/TheHubFlowTools.html
 **2. 安装gitflow-completion (安装后可用tab键自动补全branch名)**   
 https://github.com/bobthecow/git-flow-completion
 
-**3. 到git repository中初始化**   
+**3. 到git repository中初始化**
 ```sh
 $ git hf init
 ```
@@ -18,8 +18,6 @@ $ git hf init
 ### 开始一个新功能的开发 (Work on a Feature)
 
 **1. 建立新的分支**
-
-   
 ```sh
 $ git hf feature start <your initial>-<feature name>
 ```
