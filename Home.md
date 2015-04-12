@@ -56,11 +56,14 @@ $ git hf feature finish <feature branch name>
 
 ### 发布 (Release a Version)
 
+**1. 从develop分支创建临时的release分支，并merge到master分支，然后删除release分支**
 ```sh
 $ git hg update
 $ git hf release start <version>
 $ git hg release finish '<version>'
 ```
+
+**2. 在Jenkins上分布**
 
 ### 提交补丁 (Work on a Hotfix)
 
@@ -75,6 +78,8 @@ $ git hf hotfix start <version>
 ```sh
 $ git hf hotfix finish <version>
 ```
+
+**4. 在Jenkins上发布**
 
 ### 参考资料
 * [GitFlow Graph][3]
