@@ -51,7 +51,7 @@ $ git hf feature finish <feature branch name>
 ```
 
 ### 发布 (Release a Version)
-1. 
+
 ```sh
 $ git hg update
 $ git hf release start <version>
@@ -59,7 +59,7 @@ $ git hg release finish '<version>'
 ```
 
 ### 提交补丁 (Work on a Hotfix)
-1. 
+
 ```sh
 $ git hf update
 $ git hf hotfix start <version>
