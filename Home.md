@@ -56,14 +56,14 @@ $ git hf feature finish <feature branch name>
 
 ### 发布 (Release a Version)
 
-**1. 从develop分支创建临时的release分支，并merge到master分支，然后删除release分支**
+**1. 创建临时的release分支，并merge到master分支，然后删除release分支**
 ```sh
 $ git hg update
 $ git hf release start <version>
 $ git hg release finish '<version>'
 ```
 
-**2. 在Jenkins上分布**
+**2. 在Jenkins上发布**
 
 ### 提交补丁 (Work on a Hotfix)
 
