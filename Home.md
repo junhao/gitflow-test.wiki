@@ -30,27 +30,27 @@ $ git hf feature start <your initial>-<feature name>
 **2. 开发功能并测试**   
 
 
-**提交修改**   
+**3. 提交修改**   
 
 
 ```sh
 $ git hg push
 ```
 
-**在github上创建pull request, 找人做代码审核（可跳过）**   
+**4.在github上创建pull request, 找人做代码审核（可跳过）**   
 
-**审核（或自审）通过后，清理提交记录**   
+**5. 审核（或自审）通过后，清理提交记录**   
 ```sh
 $ git hf update
 $ git rebase -i develop
 $ git push -f
 ```
-目标：将所有的commits整理成一个或者几个比较重要的commit，并确保新的代码会出现在develop分支现有代码之后   
-可能在这一步会出现conflicts, 需要人工解决
+> 目标：将所有的commits整理成一个或者几个比较重要的commit，并确保新的代码会出现在develop分支现有代码之后   
+> 在这一步可能会出现conflicts, 需要人工解决
 
-**在github上merge pull request**   
+**6. 在github上merge pull request**   
 
-**终结这个功能分支**   
+**7. 终结这个功能分支**   
 ```sh
 $ git hf feature finish <feature branch name>
 ```
@@ -65,11 +65,14 @@ $ git hg release finish '<version>'
 
 ### 提交补丁 (Work on a Hotfix)
 
+**1. 创建hotfix分支
 ```sh
 $ git hf update
 $ git hf hotfix start <version>
 ```
-> 修改代码、修复线上版本   
+**2. 修改代码、修复线上版本**
+   
+**3. 提交hotfix分支**   
 ```sh
 $ git hf hotfix finish <version>
 ```
