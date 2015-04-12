@@ -10,31 +10,31 @@ http://datasift.github.io/gitflow/TheHubFlowTools.html
 **安装gitflow-completion (安装后可用tab键自动补全branch名)**   
 https://github.com/bobthecow/git-flow-completion
 
-* 到git repository中初始化
+**到git repository中初始化**   
 ```sh
 $ git hf init
 ```
 
 ### 开始一个新功能的开发 (Work on a Feature)
 
-1. 建立新的分支
+**建立新的分支**   
 ```sh
 $ git hf feature start <your initial>-<feature name>
 ```
-例如: jjh-add-wishlist   
-如果是bugfix, branch命名中加上bugfix   
-例如: jjh-bugfix-some-user-cannot-login
+> 例如: jjh-add-wishlist   
+> 如果是bugfix, branch命名中加上bugfix   
+> 例如: jjh-bugfix-some-user-cannot-login
 
-2. 开发功能并测试
+**开发功能并测试**   
 
-3. 提交修改
+**提交修改**   
 ```sh
 $ git hg push
 ```
 
-4. 在github上创建pull request, 找人做代码审核（可跳过）
+**在github上创建pull request, 找人做代码审核（可跳过）**   
 
-5. 审核（或自审）通过后，清理提交记录
+**审核（或自审）通过后，清理提交记录**   
 ```sh
 $ git hf update
 $ git rebase -i develop
@@ -43,9 +43,9 @@ $ git push -f
 目标：将所有的commits整理成一个或者几个比较重要的commit，并确保新的代码会出现在develop分支现有代码之后   
 可能在这一步会出现conflicts, 需要人工解决
 
-6. 在github上merge pull request
+**在github上merge pull request**   
 
-7. 终结这个功能分支
+**终结这个功能分支**   
 ```sh
 $ git hf feature finish <feature branch name>
 ```
@@ -64,7 +64,7 @@ $ git hg release finish '<version>'
 $ git hf update
 $ git hf hotfix start <version>
 ```
-修改代码、修复线上版本
+> 修改代码、修复线上版本
 ```sh
 $ git hf hotfix finish <version>
 ```
