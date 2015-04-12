@@ -4,13 +4,13 @@
 
 ### 开始 (Getting Started)
 
-**安装HubFlow**  
+**1. 安装HubFlow**  
 http://datasift.github.io/gitflow/TheHubFlowTools.html
 
-**安装gitflow-completion (安装后可用tab键自动补全branch名)**   
+**2. 安装gitflow-completion (安装后可用tab键自动补全branch名)**   
 https://github.com/bobthecow/git-flow-completion
 
-**到git repository中初始化**   
+**3. 到git repository中初始化**   
 ```sh
 $ git hf init
 ```
@@ -65,7 +65,7 @@ $ git hg release finish '<version>'
 
 ### 提交补丁 (Work on a Hotfix)
 
-**1. 创建hotfix分支
+**1. 创建hotfix分支**   
 ```sh
 $ git hf update
 $ git hf hotfix start <version>
