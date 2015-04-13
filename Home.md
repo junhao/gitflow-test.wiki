@@ -32,7 +32,7 @@ $ git hf feature start <your initial>-<feature name>
 
 
 ```sh
-$ git hg push
+$ git hf push
 ```
 
 **4.在github上创建pull request, 找人做代码审核（可跳过）**   
@@ -58,9 +58,9 @@ $ git hf feature finish <feature branch name>
 
 **1. 创建临时的release分支，并merge到master分支，然后删除release分支**
 ```sh
-$ git hg update
+$ git hf update
 $ git hf release start <version>
-$ git hg release finish '<version>'
+$ git hf release finish '<version>'
 ```
 
 **2. 在Jenkins上发布**
