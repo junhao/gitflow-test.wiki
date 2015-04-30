@@ -19,11 +19,11 @@ $ git hf init
 
 **1. 建立新的分支**
 ```sh
-$ git hf feature start <your initial>-<feature name>
+$ git checkout -b feature/<your initial>-<feature name>
 ```
-> 例如: jjh-add-wishlist   
-> 如果是bugfix, branch命名中加上bugfix   
-> 例如: jjh-bugfix-some-user-cannot-login
+> 例如: feature/jjh-add-wishlist   
+> 如果是bugfix, branch命名以bugfix开始   
+> 例如: bugfix/jjh-some-user-cannot-login
 
 **2. 开发功能并测试**   
 
@@ -32,26 +32,26 @@ $ git hf feature start <your initial>-<feature name>
 
 
 ```sh
-$ git hf push
+$ git push origin <feature branch name>
 ```
 
 **4.在github上创建pull request, 找人做代码审核（可跳过）**   
 
 **5. 审核（或自审）通过后，清理提交记录**   
 ```sh
-$ git hf update
+$ git checkout develop && git pull origin develop
 $ git rebase -i develop
-$ git push -f
+$ git push origin <feature branch name> -f
 ```
 > 目标：将所有的commits整理成一个或者几个比较重要的commit，并确保新的代码会出现在develop分支现有代码之后，以保持提交历史的整洁性   
 >
 > 在这一步可能会出现conflicts, 需要人工解决
 
-**6. 在github上merge pull request**   
+**6. 在github上merge pull request并删除分支**   
 
 **7. 终结这个功能分支**   
 ```sh
-$ git hf feature finish <feature branch name>
+$ git checkout develop && git pull origin develop && git branch -d <feature branch name>
 ```
 
 ### 发布 (Release a Version)
